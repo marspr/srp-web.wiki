@@ -1,5 +1,10 @@
 # Welcome to the srp-web wiki!
 
+## Documentation
+Check out the docs folder to view the documentation offline.
+
+You can also find the documentation [online](http://martin-springwald.no-ip.org/projects/srp-web/)
+
 ## How to create accounts
     /**
      * create salt and verifier for password
