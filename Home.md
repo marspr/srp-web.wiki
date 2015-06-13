@@ -3,7 +3,7 @@
 ## Documentation
 Check out the docs folder to view the documentation offline.
 
-You can also find the documentation [online](http://martin-springwald.no-ip.org/projects/srp-web/)
+You can also find the documentation [online](https://www.marspr.eu/projects/srp-web/)
 
 ## How to create accounts
     /**
